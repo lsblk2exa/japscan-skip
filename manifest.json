@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Japscan Skip Verif",
+  "version": "0.3",
+  "description": "Résout automatiquement le captcha 'Vérification humaine' de Japscan (remise en ordre des bandes).",
+  "content_scripts": [{
+    "matches": ["*://*/*"],
+    "js": ["solver-core.js", "main.js"],
+    "run_at": "document_end",
+    "all_frames": false
+  }],
+  "browser_specific_settings": { "gecko": { "id": "japscan-skip@local", "strict_min_version": "109.0" } }
+}
